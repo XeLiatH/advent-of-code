@@ -33,18 +33,18 @@ use Symfony\Component\Stopwatch\Stopwatch;
 
             $dataFilename = 'data.json';
 
-            $year = $matches[1];
-            assert(!empty($year));
+            $argYear = $matches[1];
+            assert(!empty($argYear));
 
-            $day = $matches[2] ?? null;
-            $part = $matches[3] ?? null;
+            $argDay = $matches[2] ?? null;
+            $argPart = $matches[3] ?? null;
 
-            $days = $day === null ? getDirectoryList(getSolutionDirectoryPath($year)) : [$day];
+            $days = $argDay === null ? getDirectoryList(getSolutionDirectoryPath($argYear)) : [$argDay];
 
             $output->writeln('');
 
             foreach ($days as $j => $day) {
-                $directory = getSolutionDirectoryPath($year, $day);
+                $directory = getSolutionDirectoryPath($argYear, $day);
 
                 $directoryExists = is_dir($directory);
 
@@ -58,7 +58,7 @@ use Symfony\Component\Stopwatch\Stopwatch;
                     sprintf('%s/%s', $directory, $dataFilename)
                 );
 
-                $parts = $part === null ? ['01', '02'] : [$part];
+                $parts = $argPart === null ? ['01', '02'] : [$argPart];
 
                 foreach ($parts as $part) {
                     $solutionFile = sprintf('%s/%s.php', $directory, $part);
@@ -81,7 +81,7 @@ use Symfony\Component\Stopwatch\Stopwatch;
                         $success = $result === $expectedValue;
 
                         $output->writeln([
-                            sprintf('<fg=cyan>» %s</> <fg=gray>(took %s)</>', sprintf('%d day %d part %d, scenario %d', $year, $day, (int) $part, $i + 1), formatDuration($event->getDuration())),
+                            sprintf('<fg=cyan>» %s</> <fg=gray>(took %s)</>', sprintf('%d day %d part %d, scenario %d', $argYear, $day, (int) $part, $i + 1), formatDuration($event->getDuration())),
                             sprintf('<fg=%s>  result: %s</>', $success ? 'green' : 'red', $result),
                             sprintf('<fg=white>  expected: %s</>', $expectedValue),
                         ]);
