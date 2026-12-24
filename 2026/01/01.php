@@ -11,7 +11,7 @@ return new class () implements SolutionInterface {
 
         // note: array_count_values exists and is good to be aware of
         foreach ($lines as $line) {
-            if (!$line) {
+            if ($line === '') {
                 continue;
             }
 
