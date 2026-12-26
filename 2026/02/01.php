@@ -11,12 +11,12 @@ return new class () implements SolutionInterface {
         $totalDistance = 0;
 
         $positions = [
-        'r' => 0,
-        'o' => 1,
-        'y' => 2,
-        'g' => 3,
-        'b' => 4,
-        'v' => 5,
+            'r' => 0,
+            'o' => 1,
+            'y' => 2,
+            'g' => 3,
+            'b' => 4,
+            'v' => 5,
         ];
 
         $cycleLength = count($positions);
@@ -41,6 +41,6 @@ return new class () implements SolutionInterface {
             $currentColor = $waypoint;
         }
 
-        return (string) $totalDistance;
+        return (string)$totalDistance;
     }
 };
