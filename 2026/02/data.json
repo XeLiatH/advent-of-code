@@ -2,26 +2,41 @@
     {
         "data": "obbvb",
         "expected_part_1": "16",
-        "expected_part_2": ""
+        "expected_part_2": "25"
     },
     {
         "data": "roygbv",
         "expected_part_1": "11",
-        "expected_part_2": ""
+        "expected_part_2": "31"
     },
     {
         "data": "vbgyor",
         "expected_part_1": "30",
-        "expected_part_2": ""
+        "expected_part_2": "31"
     },
     {
         "data": "vvvvvv",
         "expected_part_1": "35",
-        "expected_part_2": ""
+        "expected_part_2": "35"
     },
     {
         "data": "bbvrgrbgogrbvrbgbrrbgogbvgbvrgvgbvrgovboggrovvvgvrgvrvogrrrbvgrbrggbbvbrgbgvvrrogvvobvgggrbogvvvbororobvgggbgbgrogvrgvvggbbvvbrggbgvgvggbovgbrrvrgrgggrgbrgbgbgobvbvvbbbbgbvgvrrrgrgrgrbggobbgbgvbvgrbgbrbvrovvvvbroobgvbbogovgroogbvgrvrgggvrroobgvbbgvorgvgogbobgobvvgoggrbrgbrgbgbbgogbvgrobbbvgvvgvrgbrbgbgvggrrbrovgggbrbvrgborrggvbbvbgbvrgvbvrbgggbrovgbobbvgrvbboggrrrbbrborovogvrrbororgvbrbobgovbbbvrbogvbogvgvbrorbbrbbggrogggbrgobbrggoogrogvrbvvrgvgvgggbvovobrvggvggbrbggrvboorbborbbggbrgggvgvgbogbbrogvbrggvrogrvvgvgbbvovgrgbgbgvvgvrvrbbrggbgvbbvbbbrbvborrbvvrgbrorbvvrvggboogbrvorbbovbgrrggbrvogvgvggbvbvgorggggrvrvvogbvorgvgbgggvggrgovbvgrvboovgovbbgorgovgbgoboggrvvvbgbvvvvvbbogvrbrvogrbrgvggrrrgbvgbbgrgbbggbrbgvrbgorbvbvgvgbbobrbbbobgvvvogvvvrbrgvvbgbbgogrgrgggvrrogbrbrrrbrrgbvrvbvrvovbvgbbbbgggggvbgbvgrgbbvbvgrgvrovvgvrggvvgvboborbrbobgbrbggbvrvgogbbgggvbvbvbbbrggbggvbrvbgrrbvgvgbgoogbgrrgrgrvrrvgrbbbggvvbbobobvvoobrrvvvvbrbbogrvoobogbgorvbgrbgbvbgvvvobrbbgvgborrobrrgbbrogvorggborbrgvogvrobv",
         "expected_part_1": "3485",
-        "expected_part_2": ""
+        "expected_part_2": "6013"
+    },
+    {
+        "data": "vrvbvg",
+        "expected_part_1": "21",
+        "expected_part_2": "33"
+    },
+    {
+        "data": "groovyyoyo",
+        "expected_part_1": "37",
+        "expected_part_2": "55"
+    },
+    {
+        "data": "roygbvroygbvroygbv",
+        "expected_part_1": "23",
+        "expected_part_2": "103"
     }
 ]
